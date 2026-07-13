@@ -1,0 +1,684 @@
+export type NavLink = { label: string; href: string };
+
+export const navLinks: NavLink[] = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Projects", href: "/projects" },
+  { label: "Skills", href: "/skills" },
+  { label: "Experience", href: "/experience" },
+  { label: "Certifications", href: "/certifications" },
+  { label: "Blog", href: "/blog" },
+  { label: "Resume", href: "/resume" },
+  { label: "Contact", href: "/contact" }
+];
+
+export const stats = [
+  { label: "Years Experience", value: 2, suffix: "+" },
+  { label: "Security Assessments Delivered", value: 15, suffix: "+" },
+  { label: "Enterprise Deployments", value: 8, suffix: "+" },
+  { label: "Compliance Frameworks", value: 5, suffix: "" },
+  { label: "Security Technologies", value: 20, suffix: "+" },
+  { label: "Projects Completed", value: 6, suffix: "+" }
+];
+
+export type Service = {
+  slug: string;
+  title: string;
+  summary: string;
+  icon: string;
+  points: string[];
+  technologies: string[];
+};
+
+export const services: Service[] = [
+  {
+    slug: "penetration-testing",
+    title: "Penetration Testing",
+    summary:
+      "Web application, API, network, and infrastructure penetration testing aligned with OWASP Top 10 and CVSS scoring, delivering evidence-based, exploitation-verified findings.",
+    icon: "Bug",
+    points: [
+      "Web application & API security testing",
+      "Network & infrastructure penetration testing",
+      "Exploitation & post-exploitation analysis",
+      "CVSS-scored reporting with proof-of-concept evidence"
+    ],
+    technologies: ["Burp Suite", "Nmap", "Tenable Nessus", "Metasploit", "OWASP ZAP"]
+  },
+  {
+    slug: "siem-engineering",
+    title: "SIEM Engineering",
+    summary:
+      "End-to-end SIEM architecture and deployment — from infrastructure provisioning to log source integration, custom detection rules, and executive dashboards.",
+    icon: "Radar",
+    points: [
+      "Wazuh SIEM deployment (Manager, Indexer, Dashboard, Filebeat)",
+      "Firewall, endpoint, and cloud log source integration",
+      "Custom detection & alerting rule development",
+      "SOC and executive dashboard design"
+    ],
+    technologies: ["Wazuh", "Fortinet", "Sophos", "Cisco Syslog", "Microsoft 365"]
+  },
+  {
+    slug: "soc-consulting",
+    title: "SOC Consulting",
+    summary:
+      "Advisory on building and maturing Security Operations Center capability — monitoring workflows, escalation paths, and analyst tooling.",
+    icon: "MonitorCheck",
+    points: [
+      "Security monitoring & log correlation strategy",
+      "Alert triage and escalation workflow design",
+      "MTTI / MTTR improvement planning",
+      "Incident documentation and reporting standards"
+    ],
+    technologies: ["Wazuh", "Splunk", "ELK Stack", "Sumo Logic", "Zabbix"]
+  },
+  {
+    slug: "detection-engineering",
+    title: "Detection Engineering",
+    summary:
+      "Building custom detection content mapped to MITRE ATT&CK, tuned to reduce noise while preserving coverage against real adversary techniques.",
+    icon: "ShieldAlert",
+    points: [
+      "MITRE ATT&CK-mapped detection rules",
+      "Alert tuning and false-positive reduction",
+      "IOC analysis and threat hunting support",
+      "File integrity & configuration assessment monitoring"
+    ],
+    technologies: ["MITRE ATT&CK", "Sysmon", "VirusTotal", "Wazuh Rules Engine"]
+  },
+  {
+    slug: "grc-consulting",
+    title: "GRC Consulting",
+    summary:
+      "Governance, Risk & Compliance advisory across leading regional and international frameworks, translating regulatory requirements into actionable controls.",
+    icon: "ScrollText",
+    points: [
+      "Saudi Aramco CCC & NCA ECC readiness",
+      "SAMA Cybersecurity Framework & CST CRF alignment",
+      "ISO/IEC 27001 gap assessment",
+      "Risk assessment & remediation roadmapping"
+    ],
+    technologies: ["Saudi Aramco CCC", "NCA ECC", "SAMA CSF", "CST CRF", "ISO/IEC 27001"]
+  },
+  {
+    slug: "compliance-assessment",
+    title: "Compliance Assessment",
+    summary:
+      "Structured audits and control validation exercises that quantify compliance posture and produce clear, prioritized corrective action plans.",
+    icon: "ClipboardCheck",
+    points: [
+      "Policy & procedure review",
+      "Security control testing & validation",
+      "Multi-framework gap analysis",
+      "Executive-level compliance reporting"
+    ],
+    technologies: ["ISO/IEC 27001", "NCA ECC", "SAMA CSF", "Saudi Aramco CCC"]
+  },
+  {
+    slug: "pam-implementation",
+    title: "PAM Implementation",
+    summary:
+      "Full lifecycle deployment of Privileged Access Management using Wallix Bastion — from provisioning to session governance.",
+    icon: "KeyRound",
+    points: [
+      "Wallix Bastion deployment & hardening",
+      "Privileged account onboarding",
+      "Session recording & audit logging",
+      "Secure access hardening & governance"
+    ],
+    technologies: ["Wallix Bastion", "SSH", "RDP", "Session Recording"]
+  },
+  {
+    slug: "security-architecture",
+    title: "Security Architecture",
+    summary:
+      "Designing resilient, defensible security architectures across virtualized infrastructure, firewalls, and hybrid cloud environments.",
+    icon: "Network",
+    points: [
+      "Enterprise network & firewall architecture review",
+      "Virtualized infrastructure hardening (ESXi, Proxmox)",
+      "Hybrid cloud & Microsoft 365 security integration",
+      "Defense-in-depth control design"
+    ],
+    technologies: ["VMware ESXi", "Proxmox", "Microsoft 365", "Fortinet", "Sophos"]
+  }
+];
+
+export type SkillCategory = {
+  title: string;
+  icon: string;
+  proficiency: number;
+  proficiencyLabel: string;
+  skills: string[];
+};
+
+export const skillCategories: SkillCategory[] = [
+  {
+    title: "Offensive Security",
+    icon: "Crosshair",
+    proficiency: 85,
+    proficiencyLabel: "Daily hands-on delivery",
+    skills: [
+      "Web Application Penetration Testing",
+      "API Security Testing",
+      "Network Penetration Testing",
+      "Infrastructure Security Testing",
+      "Vulnerability Assessment",
+      "Exploitation & Post-Exploitation",
+      "OWASP Top 10",
+      "CVSS Scoring",
+      "MITRE ATT&CK"
+    ]
+  },
+  {
+    title: "Blue Team",
+    icon: "ShieldHalf",
+    proficiency: 82,
+    proficiencyLabel: "Production SIEM engineering",
+    skills: [
+      "Wazuh SIEM",
+      "Splunk",
+      "ELK Stack",
+      "Sumo Logic",
+      "Zabbix",
+      "Detection Engineering",
+      "Incident Response",
+      "Threat Hunting",
+      "Log Correlation",
+      "VirusTotal Integration",
+      "Custom Detection & Alert Rules",
+      "Custom Dashboards"
+    ]
+  },
+  {
+    title: "Governance, Risk & Compliance",
+    icon: "Landmark",
+    proficiency: 80,
+    proficiencyLabel: "Multi-framework audit experience",
+    skills: [
+      "Saudi Aramco CCC",
+      "NCA ECC",
+      "SAMA Cybersecurity Framework",
+      "CST CRF",
+      "ISO/IEC 27001",
+      "Risk Assessment",
+      "Gap Assessment",
+      "Security Controls Validation",
+      "Policy & Procedure Development"
+    ]
+  },
+  {
+    title: "Privileged Access Management",
+    icon: "KeyRound",
+    proficiency: 78,
+    proficiencyLabel: "End-to-end Wallix deployment",
+    skills: [
+      "Wallix Bastion (Deployment & Administration)",
+      "Session Recording",
+      "Audit Logging",
+      "Secure Access Hardening",
+      "Privileged Account Onboarding"
+    ]
+  },
+  {
+    title: "Security Tools",
+    icon: "Wrench",
+    proficiency: 88,
+    proficiencyLabel: "Daily toolchain",
+    skills: [
+      "Burp Suite",
+      "Nmap",
+      "Tenable Nessus",
+      "Metasploit",
+      "OpenVAS",
+      "OWASP ZAP",
+      "Wireshark",
+      "Kali Linux"
+    ]
+  },
+  {
+    title: "Infrastructure & Systems",
+    icon: "Server",
+    proficiency: 80,
+    proficiencyLabel: "Virtualized enterprise environments",
+    skills: [
+      "Ubuntu Server",
+      "Linux Administration",
+      "VMware ESXi",
+      "Proxmox",
+      "VirtualBox",
+      "Fortinet",
+      "Sophos",
+      "Cisco (Syslog Forwarding)",
+      "Microsoft 365"
+    ]
+  },
+  {
+    title: "Cloud Platforms",
+    icon: "Cloud",
+    proficiency: 55,
+    proficiencyLabel: "Fundamentals-level, growing",
+    skills: ["AWS (Fundamentals)", "Microsoft Azure (Fundamentals)"]
+  },
+  {
+    title: "Programming & Reporting",
+    icon: "Code2",
+    proficiency: 70,
+    proficiencyLabel: "Automation & reporting support",
+    skills: [
+      "Python",
+      "Bash Scripting",
+      "PowerShell",
+      "SQL",
+      "JavaScript",
+      "Power BI",
+      "Git & GitHub",
+      "MS Office"
+    ]
+  }
+];
+
+export type ExperienceItem = {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  bullets: string[];
+};
+
+export const experience: ExperienceItem[] = [
+  {
+    role: "Penetration Tester",
+    company: "Smart Shield Cyber Security Company",
+    location: "Riyadh, KSA",
+    period: "Apr 2025 – Present",
+    bullets: [
+      "Execute web application, network, and infrastructure penetration testing engagements to identify, validate, and exploit vulnerabilities across client and internal environments, aligned with OWASP Top 10 and Aramco security standards.",
+      "Conduct comprehensive vulnerability assessments using Nmap, Burp Suite, Tenable Nessus, and Wireshark; perform exploitation and post-exploitation analysis to evaluate real-world business risk.",
+      "Apply CVSS scoring methodology to prioritize identified risks and develop actionable remediation strategies aligned with client compliance requirements and security control frameworks.",
+      "Perform GRC and compliance assessments — policy reviews, risk assessments, security control testing, and gap analysis against ISO/IEC 27001, SAMA CSF, Saudi Aramco CCC, NCA ECC, and CST CRF.",
+      "Led an internal cybersecurity compliance audit for an enterprise client against the Saudi Aramco CCC framework, identifying control gaps and recommending corrective actions.",
+      "Deployed and hardened Wallix Bastion PAM and Wazuh SIEM in production environments to centralize privileged access control and enterprise-wide log monitoring and threat detection.",
+      "Deliver detailed technical and executive-level security reports including proof-of-concept evidence, CVSS risk ratings, compliance gap summaries, and prioritized mitigation recommendations."
+    ]
+  },
+  {
+    role: "Junior Cybersecurity Analyst",
+    company: "Besant Technologies",
+    location: "Chennai, India",
+    period: "May 2024 – Jan 2025",
+    bullets: [
+      "Performed security monitoring, log correlation, and network traffic analysis using SIEM platforms, enabling early threat detection and reducing mean time to identify (MTTI) security incidents.",
+      "Executed incident response and breach analysis activities including log review, root-cause analysis, and formal incident reporting to management.",
+      "Configured firewall rules, managed endpoint protection, and coordinated patch management; conducted vulnerability assessments within defined SLA timelines.",
+      "Operated Kali Linux in authorized lab and internal environments to ethically exploit known vulnerabilities, validating security gaps and supporting evidence-based remediation.",
+      "Maintained incident records, risk registers, and remediation documentation to support audit readiness and ongoing compliance activities."
+    ]
+  }
+];
+
+export type Certification = {
+  name: string;
+  issuer: string;
+  status: "Certified" | "In Progress";
+  icon: string;
+  focusArea: string;
+};
+
+export const certifications: Certification[] = [
+  {
+    name: "Certified in Cybersecurity (CC)",
+    issuer: "ISC2",
+    status: "Certified",
+    icon: "ShieldCheck",
+    focusArea: "Security principles, access control & network fundamentals"
+  },
+  {
+    name: "eLearnSecurity Junior Penetration Tester (eJPT)",
+    issuer: "INE Security",
+    status: "In Progress",
+    icon: "Target",
+    focusArea: "Practical, hands-on penetration testing methodology"
+  },
+  {
+    name: "Cisco Certified Network Associate (CCNA)",
+    issuer: "Cisco",
+    status: "Certified",
+    icon: "Network",
+    focusArea: "Enterprise networking, routing & switching fundamentals"
+  },
+  {
+    name: "Ethical Hacking & Penetration Testing",
+    issuer: "Professional Development",
+    status: "Certified",
+    icon: "Bug",
+    focusArea: "Offensive security techniques & exploitation methodology"
+  },
+  {
+    name: "Sumo Logic Fundamentals",
+    issuer: "Sumo Logic",
+    status: "Certified",
+    icon: "BarChart3",
+    focusArea: "Log analytics & cloud-native SIEM fundamentals"
+  },
+  {
+    name: "Fortinet FCF Fundamentals",
+    issuer: "Fortinet",
+    status: "Certified",
+    icon: "Flame",
+    focusArea: "Firewall administration & network security fundamentals"
+  },
+  {
+    name: "Tenable Nessus Professional",
+    issuer: "Tenable",
+    status: "Certified",
+    icon: "ScanSearch",
+    focusArea: "Vulnerability scanning & assessment methodology"
+  }
+];
+
+export type BlogPost = {
+  slug: string;
+  title: string;
+  excerpt: string;
+  tag: string;
+  readTime: string;
+};
+
+export const blogPosts: BlogPost[] = [
+  { slug: "deploying-wazuh-siem", title: "Deploying Wazuh SIEM in Production: A Practical Guide", excerpt: "A field-tested walkthrough of standing up Wazuh Manager, Indexer, and Dashboard components across virtualized enterprise infrastructure.", tag: "SIEM Engineering", readTime: "8 min" },
+  { slug: "sysmon-integration", title: "Sysmon Integration for High-Fidelity Endpoint Telemetry", excerpt: "How Sysmon configuration decisions directly shape the quality of detection engineering downstream.", tag: "Detection Engineering", readTime: "6 min" },
+  { slug: "virustotal-integration", title: "Enriching SIEM Alerts with VirusTotal IOC Analysis", excerpt: "Reducing manual triage time by wiring automated file and IOC reputation checks into the detection pipeline.", tag: "Threat Intelligence", readTime: "5 min" },
+  { slug: "cisco-syslog-integration", title: "Cisco Switch Syslog Forwarding: Lessons from the Field", excerpt: "Common pitfalls when forwarding Cisco switch logs into a centralized SIEM, and how to avoid them.", tag: "SIEM Engineering", readTime: "7 min" },
+  { slug: "owasp-top-10", title: "OWASP Top 10 in Practice: Beyond the Checklist", excerpt: "Why understanding business context matters as much as the vulnerability class when scoping a pentest.", tag: "Penetration Testing", readTime: "9 min" },
+  { slug: "mitre-attack-mapping", title: "Mapping Detection Rules to MITRE ATT&CK", excerpt: "A practical approach to aligning custom detection content with adversary tactics and techniques.", tag: "Detection Engineering", readTime: "7 min" },
+  { slug: "pentest-methodology", title: "A Repeatable Penetration Testing Methodology for Enterprise Engagements", excerpt: "Structuring recon, exploitation, and reporting phases for consistent, high-quality VAPT delivery.", tag: "Penetration Testing", readTime: "10 min" },
+  { slug: "saudi-aramco-ccc", title: "Understanding the Saudi Aramco Cybersecurity Compliance Certification (CCC)", excerpt: "What third-party vendors need to know before an Aramco CCC compliance audit.", tag: "GRC", readTime: "8 min" },
+  { slug: "nca-ecc-overview", title: "NCA Essential Cybersecurity Controls (ECC): An Overview", excerpt: "Breaking down the ECC domains and how organizations in Saudi Arabia can approach readiness.", tag: "GRC", readTime: "7 min" },
+  { slug: "sama-csf-overview", title: "SAMA Cybersecurity Framework: A Practical Introduction", excerpt: "How financial-sector entities in Saudi Arabia can interpret and operationalize the SAMA CSF.", tag: "GRC", readTime: "6 min" }
+];
+
+export type ProjectCaseStudy = {
+  slug: string;
+  title: string;
+  category: string;
+  summary: string;
+  cover: string;
+  complexity: string;
+  businessImpact: string;
+  technologies: string[];
+  overview: string;
+  objectives: string[];
+  architecture: string;
+  challenges: string[];
+  implementation: string[];
+  results: string[];
+  lessons: string[];
+  featured: boolean;
+};
+
+export const projects: ProjectCaseStudy[] = [
+  {
+    slug: "enterprise-wazuh-siem-deployment",
+    title: "Enterprise Wazuh SIEM Deployment",
+    category: "SIEM Engineering",
+    summary:
+      "Architected and deployed an enterprise-grade Wazuh SIEM environment across virtualized infrastructure, integrating firewalls, network switches, cloud services, and multi-OS endpoints for centralized detection.",
+    cover: "wazuh",
+    complexity: "Enterprise · Advanced",
+    businessImpact: "Replaced siloed logging with one centralized detection platform across the full endpoint fleet.",
+    technologies: [
+      "Wazuh (Manager, Indexer, Dashboard, Filebeat)",
+      "Ubuntu Server 22.04 LTS",
+      "VMware ESXi",
+      "Proxmox",
+      "VirtualBox",
+      "Fortinet Firewall (SNMP)",
+      "Sophos Firewall",
+      "Cisco Switches (Syslog Forwarding)",
+      "Microsoft 365 (Graph API)",
+      "VirusTotal",
+      "Sysmon"
+    ],
+    overview:
+      "This engagement involved designing and operationalizing a centralized SIEM capability from the ground up for an enterprise environment spanning multiple hypervisors and a mixed Windows, Linux, and macOS endpoint fleet. The objective was to move the client from fragmented, siloed logging toward a single pane of glass for detection and response.",
+    objectives: [
+      "Deploy a resilient, production-grade Wazuh architecture across virtualized infrastructure",
+      "Centralize log ingestion from firewalls, switches, servers, and cloud services",
+      "Achieve endpoint-level visibility across Windows, Linux, and macOS systems",
+      "Build custom detection content mapped to MITRE ATT&CK",
+      "Deliver both SOC-level and executive-level dashboards"
+    ],
+    architecture:
+      "The Wazuh Manager, Indexer, and Dashboard components were deployed on Ubuntu Server 22.04 LTS across a VMware ESXi and Proxmox hybrid virtualization layer, with Filebeat handling log shipping. Fortinet and Sophos firewalls forwarded logs via SNMP and syslog respectively, Cisco switches were configured for syslog forwarding into the Wazuh Manager, and Microsoft 365 activity was ingested via the Graph API. Wazuh agents were deployed fleet-wide across Windows, Linux, and macOS endpoints, with Sysmon layered on Windows hosts for high-fidelity process, network, and registry telemetry. VirusTotal was integrated to automatically enrich file and IOC-based alerts with reputation data.",
+    challenges: [
+      "Normalizing log formats across heterogeneous sources (firewalls, switches, cloud, endpoints) into a consistent detection pipeline",
+      "Tuning alert thresholds to preserve detection coverage while minimizing analyst fatigue from noisy defaults",
+      "Ensuring reliable syslog forwarding from Cisco network infrastructure without overloading the Manager",
+      "Balancing dashboard design between technical SOC needs and executive-level reporting clarity"
+    ],
+    implementation: [
+      "Provisioned and hardened the Wazuh Manager, Indexer, and Dashboard stack on Ubuntu Server 22.04 LTS",
+      "Configured Filebeat for reliable, resilient log shipping to the Indexer",
+      "Integrated Fortinet Firewall (SNMP), Sophos Firewall, and Cisco switches (syslog forwarding) as network log sources",
+      "Connected Microsoft 365 via Graph API for cloud identity and activity telemetry",
+      "Deployed Wazuh agents across the Windows, Linux, and macOS endpoint fleet, layering Sysmon on Windows hosts",
+      "Integrated VirusTotal for automated IOC and file-reputation enrichment",
+      "Authored custom detection and alerting rules mapped to MITRE ATT&CK techniques",
+      "Designed and built separate SOC-analyst and executive-level dashboards"
+    ],
+    results: [
+      "Established a single centralized logging and detection platform across previously siloed infrastructure",
+      "Achieved endpoint coverage across the full Windows, Linux, and macOS fleet",
+      "Reduced manual IOC triage effort through automated VirusTotal enrichment",
+      "Delivered custom, MITRE ATT&CK-aligned detection content tuned for the client's environment",
+      "Provided leadership with clear, non-technical dashboards summarizing security posture and detection activity"
+    ],
+    lessons: [
+      "Early investment in log normalization pays dividends later in detection rule accuracy",
+      "Executive dashboards require a fundamentally different design language than analyst-facing views",
+      "Network device log forwarding (Cisco, firewalls) needs careful rate and volume planning to avoid ingestion bottlenecks"
+    ],
+    featured: true
+  },
+  {
+    slug: "enterprise-wallix-pam-deployment",
+    title: "Enterprise Wallix Bastion PAM Deployment",
+    category: "Privileged Access Management",
+    summary:
+      "End-to-end deployment of Wallix Bastion PAM — from ISO provisioning through production hardening — onboarding enterprise Linux and Windows servers with full session governance.",
+    cover: "wallix",
+    complexity: "Enterprise · Intermediate",
+    businessImpact: "Closed a privileged-access audit gap by brokering every administrative session through a governed, recorded pathway.",
+    technologies: [
+      "Wallix Bastion",
+      "VMware ESXi",
+      "SSH",
+      "RDP",
+      "Session Recording",
+      "Audit Logging"
+    ],
+    overview:
+      "This project delivered a complete Privileged Access Management capability for an enterprise client, replacing ad hoc administrative access with a governed, auditable, single point of privileged entry into critical Linux and Windows infrastructure.",
+    objectives: [
+      "Provision and harden the Wallix Bastion virtual appliance in production",
+      "Onboard enterprise Linux and Windows servers under centralized privileged access control",
+      "Enable full session recording and audit logging for compliance and forensic readiness",
+      "Validate secure access hardening across administrative account tiers"
+    ],
+    architecture:
+      "The Wallix Bastion virtual appliance was provisioned on VMware ESXi directly from the official Wallix Support Portal ISO. Boot Admin, Super Admin, and Administrator account tiers were configured with secure web access, encryption, and passphrase hardening. Enterprise Linux and Windows servers were then onboarded as managed targets, with SSH and RDP connectivity brokered through the Bastion rather than direct access.",
+    challenges: [
+      "Migrating existing administrative workflows to a brokered-access model without disrupting operations",
+      "Validating SSH and session recording reliability across a mixed Linux and Windows server estate",
+      "Establishing account tiering (Boot Admin, Super Admin, Administrator) aligned with least-privilege principles"
+    ],
+    implementation: [
+      "Provisioned the Wallix Bastion virtual appliance on VMware ESXi from the official support portal ISO",
+      "Configured Boot Admin, Super Admin, and Administrator accounts with secure web access and passphrase hardening",
+      "Onboarded enterprise Linux and Windows servers as managed privileged targets",
+      "Validated SSH connectivity, session recording, and audit logging across onboarded systems",
+      "Integrated enterprise applications with Wallix Bastion for centralized privileged access management",
+      "Performed end-to-end testing, deployment validation, and operational handover"
+    ],
+    results: [
+      "Delivered a fully governed privileged access pathway across enterprise Linux and Windows infrastructure",
+      "Enabled complete session recording and audit logging for every privileged session",
+      "Strengthened compliance posture ahead of regulatory and client audit requirements",
+      "Provided a documented operational handover for ongoing administration"
+    ],
+    lessons: [
+      "Account tiering decisions early in deployment materially simplify ongoing PAM governance",
+      "Session recording and audit logging should be validated per-target, not assumed at the platform level"
+    ],
+    featured: true
+  },
+  {
+    slug: "network-penetration-testing",
+    title: "Network Penetration Testing",
+    category: "Offensive Security",
+    summary:
+      "Enterprise network penetration testing identifying and exploiting vulnerabilities across firewalls, routers, switches, and critical network systems.",
+    cover: "network-pentest",
+    complexity: "Enterprise · Advanced",
+    businessImpact: "Gave the client's technical team a validated, prioritized remediation list ahead of a compliance audit deadline.",
+    technologies: ["Nmap", "Tenable Nessus", "Burp Suite", "OpenVAS", "OWASP ZAP", "PowerShell", "Wireshark"],
+    overview:
+      "A comprehensive network penetration test was conducted against enterprise client infrastructure to identify exploitable weaknesses in network devices and critical systems before they could be leveraged by real-world attackers.",
+    objectives: [
+      "Identify vulnerabilities across firewalls, routers, switches, and critical network systems",
+      "Exploit validated vulnerabilities to demonstrate real-world business risk",
+      "Eliminate false positives through manual and scripted verification",
+      "Deliver CVSS-scored findings with proof-of-concept evidence"
+    ],
+    architecture:
+      "Testing followed a structured methodology of reconnaissance, automated scanning, manual verification, and exploitation, layered against the client's network segmentation and critical infrastructure zones.",
+    challenges: [
+      "Distinguishing genuine vulnerabilities from scanner false positives across a large device inventory",
+      "Safely validating exploitation paths in a live enterprise network without service disruption",
+      "Mapping technical findings to OWASP Top 10 categories for consistent client reporting"
+    ],
+    implementation: [
+      "Performed reconnaissance and asset discovery across the client's network estate",
+      "Executed automated vulnerability scanning using Nmap, Tenable Nessus, OpenVAS, and OWASP ZAP",
+      "Conducted manual testing and PowerShell-based verification to eliminate false positives",
+      "Identified and exploited OWASP Top 10 vulnerabilities across firewalls, routers, and switches",
+      "Applied CVSS scoring methodology to prioritize findings by business risk",
+      "Delivered a CVSS-scored report with proof-of-concept evidence and remediation recommendations"
+    ],
+    results: [
+      "Delivered a validated set of exploitable vulnerabilities with proof-of-concept evidence",
+      "Provided prioritized, CVSS-scored remediation guidance to the client's technical team",
+      "Eliminated false positives through rigorous manual verification, increasing report credibility"
+    ],
+    lessons: [
+      "Manual verification is essential to preserving client trust in automated scan output",
+      "CVSS scoring alone is insufficient without clear business-risk framing for non-technical stakeholders"
+    ],
+    featured: true
+  },
+  {
+    slug: "web-application-penetration-testing",
+    title: "Web Application Penetration Testing",
+    category: "Offensive Security",
+    summary:
+      "OWASP Top 10-aligned web application penetration testing engagements identifying, validating, and reporting exploitable vulnerabilities.",
+    cover: "webapp-pentest",
+    complexity: "Enterprise · Intermediate",
+    businessImpact: "Strengthened client confidence in application security posture ahead of go-live, with a clear remediation roadmap.",
+    technologies: ["Burp Suite", "OWASP ZAP", "Nmap", "Tenable Nessus", "Wireshark"],
+    overview:
+      "Web application penetration testing engagements were conducted for enterprise clients to identify vulnerabilities across authentication, session management, input handling, and business logic layers.",
+    objectives: [
+      "Identify OWASP Top 10 vulnerabilities within client web applications",
+      "Validate and exploit findings to confirm real-world impact",
+      "Deliver CVSS-scored, evidence-backed reporting with remediation guidance"
+    ],
+    architecture:
+      "Testing was performed using a combination of automated scanning (Burp Suite, OWASP ZAP) and manual testing techniques across authentication flows, session handling, input validation, and access control layers of each target application.",
+    challenges: [
+      "Testing business-logic vulnerabilities that automated tools cannot detect",
+      "Validating findings without impacting production application availability",
+      "Communicating technical web application risk in terms non-technical stakeholders could act on"
+    ],
+    implementation: [
+      "Mapped application attack surface across authentication, session management, and input handling layers",
+      "Executed automated scanning using Burp Suite and OWASP ZAP",
+      "Performed manual testing for business-logic and access-control vulnerabilities",
+      "Applied CVSS scoring methodology to prioritize identified risks",
+      "Delivered proof-of-concept-backed reports with prioritized remediation guidance"
+    ],
+    results: [
+      "Identified and validated OWASP Top 10 vulnerabilities across tested applications",
+      "Delivered CVSS-scored reports with clear, prioritized remediation roadmaps",
+      "Strengthened client confidence in application security posture ahead of go-live"
+    ],
+    lessons: [
+      "Manual business-logic testing consistently surfaces the highest-impact findings",
+      "Clear proof-of-concept evidence significantly accelerates client remediation timelines"
+    ],
+    featured: true
+  },
+  {
+    slug: "cybersecurity-awareness-platform",
+    title: "Cybersecurity Awareness Platform",
+    category: "Security Engineering",
+    summary:
+      "A full-stack cybersecurity awareness platform simulating real-world phishing and social engineering attacks with role-based training and completion tracking.",
+    cover: "awareness-platform",
+    complexity: "Independent Build · Intermediate",
+    businessImpact: "Gave organizations a measurable way to track phishing-readiness training completion instead of one-off awareness emails.",
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "MySQL", "GitHub", "Netlify"],
+    overview:
+      "This project was designed to help organizations build employee resilience against phishing and social engineering by simulating realistic attack scenarios in a controlled, trackable environment.",
+    objectives: [
+      "Simulate real-world phishing and social engineering attacks across difficulty tiers",
+      "Provide role-based dashboards for administrators and employees",
+      "Track training completion for compliance and awareness reporting"
+    ],
+    architecture:
+      "A full-stack web application was built with a Node.js backend, MySQL data layer, and a JavaScript front end, implementing role-based access control (RBAC) to separate administrator and employee experiences.",
+    challenges: [
+      "Designing phishing scenarios realistic enough to be effective without being deceptive beyond training intent",
+      "Implementing RBAC cleanly across admin and employee dashboards",
+      "Building a completion-tracking model suitable for compliance reporting"
+    ],
+    implementation: [
+      "Designed phishing and social engineering scenarios across Easy, Medium, and Hard difficulty levels",
+      "Built role-based access control (RBAC) for Admin and Employee dashboards",
+      "Developed training modules with completion tracking",
+      "Implemented the application using HTML, CSS, JavaScript, Node.js, and MySQL",
+      "Deployed via GitHub and Netlify for cloud-based enterprise access"
+    ],
+    results: [
+      "Delivered a working, deployable awareness training platform with tiered simulation difficulty",
+      "Enabled administrators to track employee completion and readiness",
+      "Demonstrated full-stack development capability alongside core security engineering skills"
+    ],
+    lessons: [
+      "Security awareness tooling benefits from the same UX rigor as customer-facing products",
+      "Completion tracking data is only useful if paired with a clear remediation/training loop"
+    ],
+    featured: false
+  }
+];
+
+export const resumes = [
+  {
+    label: "Cyber Security Consultant Resume",
+    description: "Flagship consulting resume combining VAPT, SIEM, GRC, and PAM experience.",
+    file: "/resumes/Mohamed_Aadil_Resume_CyberSecurityConsultant.pdf"
+  },
+  {
+    label: "Penetration Tester Resume",
+    description: "Focused on VAPT, offensive security tooling, and exploitation methodology.",
+    file: "/resumes/Mohamed_Aadil_Resume_PenetrationTester.pdf"
+  },
+  {
+    label: "SIEM Engineer Resume",
+    description: "Positioned around Wazuh SIEM engineering, detection, and blue team capability.",
+    file: "/resumes/Mohamed_Aadil_Resume_SIEMEngineer.pdf"
+  }
+];
