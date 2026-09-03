@@ -6,7 +6,7 @@ import { experience } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional experience as a Penetration Tester and GRC Consultant at Smart Shield Cyber Security Company (Riyadh, KSA) and Junior Cybersecurity Analyst at Besant Technologies (Chennai, India)."
+    "Professional experience as a Cybersecurity Engineer and Technical Presales Consultant at Smart Shield Cyber Security Company (Riyadh, KSA), and Junior Cybersecurity Analyst at Besant Technologies (Chennai, India)."
 };
 
 export default function ExperiencePage() {
@@ -17,7 +17,7 @@ export default function ExperiencePage() {
           <SectionHeading
             eyebrow="Experience"
             title="Professional Experience"
-            description="Hands-on delivery across enterprise penetration testing, SIEM engineering, GRC, and privileged access management for clients in Saudi Arabia and India."
+            description="Hands-on delivery across enterprise penetration testing, SIEM engineering, GRC, privileged access management, and technical presales & solution consulting for clients in Saudi Arabia and India."
           />
           <div className="mt-16">
             <Timeline items={experience} />

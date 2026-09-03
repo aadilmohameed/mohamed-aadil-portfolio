@@ -7,7 +7,7 @@ import { Target, Eye, Compass, ShieldCheck, GraduationCap } from "lucide-react";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Mohamed Aadil's journey into cybersecurity consulting — from ethical hacking labs to enterprise VAPT, SIEM, and GRC engagements across Saudi Arabia and India."
+    "Learn about Mohamed Aadil — a Cybersecurity Engineer and Technical Presales Consultant with experience in Penetration Testing, SIEM Engineering, GRC, PAM, and Cybersecurity Solution Consulting across Saudi Arabia and India."
 };
 
 const values = [
@@ -46,8 +46,8 @@ const timeline = [
   },
   {
     year: "Apr 2025 – Present",
-    title: "Penetration Tester, Smart Shield Cyber Security Company",
-    text: "Delivering VAPT, SIEM engineering, GRC, and PAM engagements for enterprise clients across Saudi Arabia, including work aligned with Saudi Aramco security standards."
+    title: "Cybersecurity Engineer & Technical Presales Consultant, Smart Shield Cyber Security",
+    text: "Delivering VAPT, SIEM engineering, GRC, and PAM engagements for enterprise clients across Saudi Arabia, while supporting technical presales — customer discovery, solution recommendation, OEM coordination, and proposal preparation — across SIEM, Vulnerability Management, PAM, and Email Security."
   }
 ];
 
@@ -59,8 +59,8 @@ export default function AboutPage() {
         <div className="container-section relative">
           <SectionHeading
             eyebrow="About Me"
-            title="A Consultant Who Builds, Breaks, and Governs Security"
-            description="I approach cybersecurity from three angles at once: as an attacker probing for weaknesses, as an engineer building the detection capability to catch them, and as an advisor ensuring the whole program stands up to regulatory scrutiny."
+            title="A Consultant Who Builds, Breaks, Governs, and Sells Security"
+            description="I operate across the full security lifecycle — as an attacker probing for weaknesses, an engineer deploying detection capability, a compliance advisor, and a technical presales consultant helping organizations identify and select the right cybersecurity solutions."
           />
         </div>
       </section>
@@ -85,10 +85,13 @@ export default function AboutPage() {
                   exploitation attempt.
                 </p>
                 <p>
-                  Today, as a Penetration Tester and GRC Consultant for enterprise clients in the
-                  Kingdom of Saudi Arabia, I work across the full security lifecycle — from VAPT
-                  engagements scored against CVSS, to standing up Wazuh SIEM and Wallix Bastion PAM in
-                  production, to compliance audits against frameworks like Saudi Aramco CCC and NCA ECC.
+                  Today, working at Smart Shield Cyber Security in Riyadh, I operate across the full
+                  security lifecycle — from VAPT engagements scored against CVSS, to standing up Wazuh
+                  SIEM and Wallix Bastion PAM in production, to compliance audits against frameworks
+                  like Saudi Aramco CCC and NCA ECC. Alongside delivery work, I also support the
+                  technical presales function: engaging enterprise customers in discovery sessions,
+                  recommending cybersecurity solutions, coordinating OEM demonstrations and POC
+                  activities, and assisting in technical proposal and RFP/RFQ preparation.
                 </p>
               </div>
             </div>

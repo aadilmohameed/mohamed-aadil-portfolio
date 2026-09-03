@@ -19,6 +19,7 @@ import {
   BarChart3,
   Flame,
   ScanSearch,
+  Handshake,
   LucideIcon
 } from "lucide-react";
 
@@ -42,7 +43,8 @@ export const iconMap: Record<string, LucideIcon> = {
   Target,
   BarChart3,
   Flame,
-  ScanSearch
+  ScanSearch,
+  Handshake
 };
 
 export function Icon({ name, className }: { name: string; className?: string }) {

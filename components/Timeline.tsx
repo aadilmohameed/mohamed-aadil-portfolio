@@ -1,6 +1,7 @@
 import { Briefcase, MapPin } from "lucide-react";
 import { ExperienceItem } from "@/lib/data";
 import Reveal from "./Reveal";
+import { ChevronRight } from "lucide-react";
 
 export default function Timeline({ items }: { items: ExperienceItem[] }) {
   return (
@@ -31,6 +32,24 @@ export default function Timeline({ items }: { items: ExperienceItem[] }) {
                     </li>
                   ))}
                 </ul>
+                {item.subsections?.map((sub) => (
+                  <div key={sub.title} className="mt-5 border-t border-white/10 pt-5">
+                    <div className="mb-3 flex items-center gap-2">
+                      <ChevronRight className="h-3.5 w-3.5 shrink-0 text-accent-light" />
+                      <span className="text-[11.5px] font-semibold uppercase tracking-wider text-accent-light">
+                        {sub.title}
+                      </span>
+                    </div>
+                    <ul className="space-y-2.5">
+                      {sub.bullets.map((b) => (
+                        <li key={b} className="text-[13.5px] leading-relaxed text-gray-400">
+                          <span className="mr-2 text-accent-light">▸</span>
+                          {b}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             </div>
           </Reveal>

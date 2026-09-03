@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: `${site.name} | Cyber Security Consultant & Penetration Tester`,
+    default: `${site.name} | Cybersecurity Engineer & Technical Presales Consultant`,
     template: `%s | ${site.name}`
   },
   description: site.description,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: site.domain,
     siteName: site.name,
-    title: `${site.name} | Cyber Security Consultant & Penetration Tester`,
+    title: `${site.name} | Cybersecurity Engineer & Technical Presales Consultant`,
     description: site.description
   },
   twitter: {
@@ -41,7 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Person",
     name: site.name,
-    jobTitle: "Cyber Security Consultant",
+    jobTitle: "Cybersecurity Engineer & Technical Presales Consultant",
     description: site.description,
     url: site.domain,
     email: site.email,
@@ -57,9 +57,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       "Wazuh",
       "GRC",
       "Privileged Access Management",
+      "Technical Presales",
+      "Cybersecurity Consulting",
+      "Solution Design",
+      "Microsoft 365 Security",
+      "Vulnerability Management",
+      "Security Architecture",
       "OWASP Top 10",
       "MITRE ATT&CK",
-      "ISO 27001"
+      "ISO 27001",
+      "NCA ECC",
+      "SAMA CSF"
     ]
   };
 

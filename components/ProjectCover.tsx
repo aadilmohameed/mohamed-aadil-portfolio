@@ -1,4 +1,4 @@
-import { Radar, KeyRound, Network, Globe, GraduationCap, ShieldCheck } from "lucide-react";
+import { Radar, KeyRound, Network, Globe, GraduationCap, ShieldCheck, Handshake } from "lucide-react";
 
 const variants: Record<string, { icon: JSX.Element; gradient: string }> = {
   wazuh: {
@@ -20,6 +20,10 @@ const variants: Record<string, { icon: JSX.Element; gradient: string }> = {
   "awareness-platform": {
     icon: <GraduationCap className="h-10 w-10" />,
     gradient: "from-violet-600/25 via-violet-900/10 to-transparent"
+  },
+  "presales-consulting": {
+    icon: <Handshake className="h-10 w-10" />,
+    gradient: "from-teal-600/30 via-teal-900/10 to-transparent"
   }
 };
 

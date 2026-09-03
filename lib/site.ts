@@ -1,8 +1,9 @@
 export const site = {
   name: "Mohamed Aadil",
-  title: "Cyber Security Consultant",
+  title: "Cybersecurity Engineer & Technical Presales Consultant",
   taglineTitles: [
-    "Cyber Security Consultant",
+    "Cybersecurity Engineer",
+    "Technical Presales Consultant",
     "Penetration Tester",
     "SIEM Engineer",
     "GRC Consultant"
@@ -15,16 +16,31 @@ export const site = {
   github: "https://github.com/mohamedaadil",
   experienceYears: "2+",
   description:
-    "Mohamed Aadil is a Cyber Security Consultant specializing in Penetration Testing, SIEM Engineering, GRC, and Privileged Access Management for enterprise clients across Saudi Arabia and India.",
+    "Mohamed Aadil is a Cybersecurity Engineer and Technical Presales Consultant specializing in Penetration Testing, SIEM Engineering, GRC, Privileged Access Management, and Cybersecurity Solution Consulting for enterprise clients across Saudi Arabia and India.",
   keywords: [
-    "Cyber Security Consultant",
+    "Cybersecurity Engineer",
+    "Technical Presales Consultant",
+    "Cybersecurity Consultant",
+    "Security Consultant",
+    "Solution Consultant",
     "Penetration Tester Saudi Arabia",
     "SIEM Engineer",
     "Wazuh SIEM Consultant",
     "GRC Consultant",
+    "Security Solution Design",
+    "Cybersecurity Solutions",
+    "Security Architecture",
+    "Technical Presales",
+    "Security Consulting",
+    "Technical Sales",
+    "Security Operations",
+    "Cloud Security",
+    "Microsoft 365 Security",
+    "Vulnerability Assessment",
     "Saudi Aramco CCC",
     "NCA ECC",
     "SAMA Cybersecurity Framework",
+    "ISO 27001",
     "Wallix Bastion PAM",
     "VAPT Consultant Riyadh"
   ]

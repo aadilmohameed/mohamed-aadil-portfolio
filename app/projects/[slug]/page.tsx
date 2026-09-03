@@ -14,7 +14,8 @@ import {
   Lightbulb,
   ArrowRight,
   Gauge,
-  CircleDot
+  CircleDot,
+  Mail
 } from "lucide-react";
 
 const phases = ["Discovery", "Architecture Design", "Implementation", "Validation", "Handover"];
@@ -137,6 +138,38 @@ export default function ProjectCaseStudyPage({ params }: { params: { slug: strin
                 </Reveal>
               );
             })}
+
+            {project.integrations?.map((integration, idx) => (
+              <Reveal key={integration.title} delay={0.05 + sections.length * 0.04 + idx * 0.04}>
+                <div>
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent/10 text-accent-light">
+                      <Mail className="h-[18px] w-[18px]" />
+                    </div>
+                    <h2 className="font-display text-xl font-semibold text-white">{integration.title}</h2>
+                  </div>
+                  <p className="mt-4 text-[15px] leading-relaxed text-gray-400">{integration.description}</p>
+                  <ul className="mt-5 space-y-3">
+                    {integration.keyAchievements.map((item) => (
+                      <li
+                        key={item}
+                        className="glass-card flex items-start gap-3 p-4 text-[14px] leading-relaxed text-gray-300"
+                      >
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    {integration.highlights.map((h) => (
+                      <span key={h} className="badge border-success/30 bg-success/[0.05] text-success">
+                        ✓ {h}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
           </div>
 
           <div className="lg:sticky lg:top-28 lg:self-start">

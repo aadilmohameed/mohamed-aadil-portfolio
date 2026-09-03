@@ -193,6 +193,31 @@ export const skillCategories: SkillCategory[] = [
     ]
   },
   {
+    title: "Technical Presales & Consulting",
+    icon: "Handshake",
+    proficiency: 75,
+    proficiencyLabel: "Active presales & solution consulting",
+    skills: [
+      "Technical Presales",
+      "Cybersecurity Consulting",
+      "Solution Design",
+      "Requirement Gathering",
+      "Customer Engagement",
+      "Technical Presentations",
+      "Product Demonstrations",
+      "Proof of Concept (POC)",
+      "Solution Architecture",
+      "Technical Proposal Writing",
+      "RFP/RFQ Response",
+      "BOM Preparation",
+      "SOW Preparation",
+      "OEM Coordination",
+      "Vendor Management",
+      "Customer Workshops",
+      "Solution Validation"
+    ]
+  },
+  {
     title: "Governance, Risk & Compliance",
     icon: "Landmark",
     proficiency: 80,
@@ -280,12 +305,18 @@ export const skillCategories: SkillCategory[] = [
   }
 ];
 
+export type ExperienceSubsection = {
+  title: string;
+  bullets: string[];
+};
+
 export type ExperienceItem = {
   role: string;
   company: string;
   location: string;
   period: string;
   bullets: string[];
+  subsections?: ExperienceSubsection[];
 };
 
 export const experience: ExperienceItem[] = [
@@ -302,6 +333,20 @@ export const experience: ExperienceItem[] = [
       "Led an internal cybersecurity compliance audit for an enterprise client against the Saudi Aramco CCC framework, identifying control gaps and recommending corrective actions.",
       "Deployed and hardened Wallix Bastion PAM and Wazuh SIEM in production environments to centralize privileged access control and enterprise-wide log monitoring and threat detection.",
       "Deliver detailed technical and executive-level security reports including proof-of-concept evidence, CVSS risk ratings, compliance gap summaries, and prioritized mitigation recommendations."
+    ],
+    subsections: [
+      {
+        title: "Technical Presales & Solution Consulting",
+        bullets: [
+          "Participated in customer technical discovery meetings to understand business objectives, infrastructure environment, and cybersecurity requirements.",
+          "Recommended suitable cybersecurity solutions — including SIEM, Vulnerability Management, PAM, Email Security, and Endpoint Security — aligned to customer security posture and compliance obligations.",
+          "Coordinated with OEMs and cybersecurity vendors for product demonstrations, licensing discussions, and Proof of Concept (POC) activities.",
+          "Assisted in preparing technical proposals, Statements of Work (SOW), Bills of Materials (BOM), and RFP/RFQ responses in collaboration with the sales team.",
+          "Presented cybersecurity solution architectures and implementation approaches to customer stakeholders.",
+          "Worked alongside sales and implementation teams to translate customer requirements into actionable technical cybersecurity solutions.",
+          "Supported customers during solution evaluations and technology selection throughout the presales lifecycle."
+        ]
+      }
     ]
   },
   {
@@ -400,6 +445,13 @@ export const blogPosts: BlogPost[] = [
   { slug: "sama-csf-overview", title: "SAMA Cybersecurity Framework: A Practical Introduction", excerpt: "How financial-sector entities in Saudi Arabia can interpret and operationalize the SAMA CSF.", tag: "GRC", readTime: "6 min" }
 ];
 
+export type ProjectIntegration = {
+  title: string;
+  description: string;
+  keyAchievements: string[];
+  highlights: string[];
+};
+
 export type ProjectCaseStudy = {
   slug: string;
   title: string;
@@ -416,6 +468,7 @@ export type ProjectCaseStudy = {
   implementation: string[];
   results: string[];
   lessons: string[];
+  integrations?: ProjectIntegration[];
   featured: boolean;
 };
 
@@ -439,6 +492,9 @@ export const projects: ProjectCaseStudy[] = [
       "Sophos Firewall",
       "Cisco Switches (Syslog Forwarding)",
       "Microsoft 365 (Graph API)",
+      "Office 365 Audit Logs",
+      "SMTP",
+      "Email Alerting",
       "VirusTotal",
       "Sysmon"
     ],
@@ -480,6 +536,30 @@ export const projects: ProjectCaseStudy[] = [
       "Early investment in log normalization pays dividends later in detection rule accuracy",
       "Executive dashboards require a fundamentally different design language than analyst-facing views",
       "Network device log forwarding (Cisco, firewalls) needs careful rate and volume planning to avoid ingestion bottlenecks"
+    ],
+    integrations: [
+      {
+        title: "Microsoft 365 & Email Alert Integration",
+        description:
+          "Successfully implemented Microsoft 365 (Office 365) integration with Wazuh SIEM using the Microsoft Graph API to collect cloud audit logs and enhance centralized security monitoring.",
+        keyAchievements: [
+          "Integrated Microsoft 365 Audit Logs with Wazuh using the Microsoft Graph API",
+          "Configured Wazuh to collect and monitor Microsoft 365 security events",
+          "Developed a custom email alert workflow for High and Critical severity alerts",
+          "Configured SMTP email notifications to deliver security alerts directly to the client's mailbox",
+          "Customized Wazuh alert rules to minimize false positives while ensuring critical incidents are immediately notified",
+          "Validated the complete alerting pipeline by generating test events and confirming successful email delivery",
+          "Improved incident response by enabling near real-time security notifications"
+        ],
+        highlights: [
+          "Microsoft 365 Graph API Integration",
+          "Office 365 Audit Log Collection",
+          "Custom Email Alerting",
+          "High & Critical Severity Notifications",
+          "SMTP Integration",
+          "End-to-End Alert Validation"
+        ]
+      }
     ],
     featured: true
   },
@@ -532,6 +612,66 @@ export const projects: ProjectCaseStudy[] = [
     lessons: [
       "Account tiering decisions early in deployment materially simplify ongoing PAM governance",
       "Session recording and audit logging should be validated per-target, not assumed at the platform level"
+    ],
+    featured: true
+  },
+  {
+    slug: "cybersecurity-solution-consulting",
+    title: "Cybersecurity Solution Consulting & Technical Presales",
+    category: "Technical Presales",
+    summary:
+      "Supported enterprise customers throughout the cybersecurity solution lifecycle — conducting technical discovery, recommending security technologies, coordinating vendor demonstrations, and assisting in proposal preparation for SIEM, Vulnerability Management, PAM, and Email Security engagements.",
+    cover: "presales-consulting",
+    complexity: "Enterprise · Consulting",
+    businessImpact: "Helped enterprise customers identify, evaluate, and select the right cybersecurity technologies — reducing solution selection risk and supporting faster, more informed deployment decisions.",
+    technologies: [
+      "Wazuh SIEM",
+      "Tenable Nessus",
+      "Microsoft 365 Security",
+      "PAM",
+      "Email Security",
+      "Endpoint Security",
+      "Vulnerability Management",
+      "Security Compliance",
+      "Solution Design",
+      "RFP/RFQ"
+    ],
+    overview:
+      "This engagement area covers the technical presales and solution consulting work carried out alongside the delivery team at Smart Shield Cyber Security. The focus was on engaging enterprise customers from the earliest stages of their security requirements — understanding their infrastructure, business objectives, and compliance posture — through to recommending, demonstrating, and validating the right cybersecurity solutions.",
+    objectives: [
+      "Understand customer business objectives, infrastructure environments, and existing security posture",
+      "Recommend cybersecurity solutions aligned to customer requirements and compliance obligations",
+      "Coordinate product demonstrations and POC activities with OEMs and cybersecurity vendors",
+      "Assist in preparing technical proposals, SOW, BOM, and RFP/RFQ responses",
+      "Support customers through solution evaluation, vendor selection, and technology decisions"
+    ],
+    architecture:
+      "The presales engagement model followed a structured lifecycle: initial requirement discovery sessions with customer stakeholders, followed by technical environment analysis, solution mapping, vendor and OEM coordination for demonstrations and POC activities, and finally proposal and documentation support. This lifecycle was applied across solution areas including SIEM, Vulnerability Management, PAM, Email Security, and Endpoint Security.",
+    challenges: [
+      "Translating diverse customer requirements — spanning compliance, operational risk, and budget constraints — into a coherent, justified solution recommendation",
+      "Coordinating between multiple OEMs and vendors while maintaining consistent engagement timelines",
+      "Communicating complex security architectures clearly to both technical teams and non-technical customer stakeholders",
+      "Scoping Proof of Concept activities to demonstrate value without overextending pre-sales resources"
+    ],
+    implementation: [
+      "Conducted technical discovery meetings with customer stakeholders to capture requirements, infrastructure details, and security objectives",
+      "Mapped customer requirements to appropriate cybersecurity solutions across SIEM, Vulnerability Management, PAM, Email Security, and Endpoint Security",
+      "Coordinated with OEM and vendor technical teams to schedule and deliver product demonstrations and POC activities",
+      "Prepared and contributed to technical proposals, Statements of Work (SOW), Bills of Materials (BOM), and RFP/RFQ response documents",
+      "Presented solution architectures and implementation approaches to customer decision-makers",
+      "Supported customers during evaluation phases, addressing technical questions and validating solution fit",
+      "Worked alongside sales and implementation teams to ensure seamless handoff from presales to delivery"
+    ],
+    results: [
+      "Supported multiple enterprise customers through the full presales lifecycle from requirement gathering to solution recommendation",
+      "Enabled informed technology selection decisions by delivering clear, evidence-based solution comparisons and demonstrations",
+      "Strengthened customer confidence through structured technical engagement and transparent proposal documentation",
+      "Built effective working relationships with OEM and vendor technical teams to accelerate demonstration and POC coordination"
+    ],
+    lessons: [
+      "Deep technical credibility — knowing the products at implementation depth — significantly increases customer trust during presales",
+      "Clear documentation of customer requirements early in the engagement prevents scope misalignment later",
+      "Effective presales requires equal emphasis on business context and technical fit — neither alone is sufficient"
     ],
     featured: true
   },

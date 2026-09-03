@@ -11,6 +11,7 @@ import { site } from "@/lib/site";
 const disciplines = [
   "Penetration Testing",
   "SIEM Engineering",
+  "Technical Presales & Consulting",
   "Detection Engineering",
   "Governance, Risk & Compliance",
   "Privileged Access Management"
