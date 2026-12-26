@@ -17,6 +17,26 @@ export default function HomePage() {
       <Hero />
       <StatsSection />
 
+      {/* Featured career initiative */}
+      <section className="section-padding border-y border-white/10 bg-secondary/30">
+        <div className="container-section">
+          <Reveal>
+            <div className="relative overflow-hidden rounded-3xl border border-accent/25 bg-gradient-to-br from-accent/15 via-secondary to-primary p-7 sm:p-10 lg:p-12">
+              <div className="absolute inset-0 grid-overlay opacity-25" />
+              <div className="relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+                <div className="max-w-3xl">
+                  <span className="section-eyebrow">Featured initiative · Riyadh, Saudi Arabia</span>
+                  <p className="mt-6 text-xs font-semibold uppercase tracking-[0.22em] text-accent-light">44 Days. One Mission. One Opportunity.</p>
+                  <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">GETTING HIRED BEFORE RAMADAN 🇸🇦</h2>
+                  <p className="mt-4 max-w-2xl text-sm leading-relaxed text-gray-400 sm:text-base">A personal career initiative to pursue a cybersecurity opportunity in Saudi Arabia through direct company visits, professional networking and consistent action. Follow the journey as it develops.</p>
+                </div>
+                <Link href="/campaign" className="btn-primary w-fit">Explore the campaign <ArrowRight className="h-4 w-4" /></Link>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* Trust strip */}
       <section className="section-padding border-b border-white/10">
         <div className="container-section">
@@ -28,19 +48,19 @@ export default function HomePage() {
                 </div>
                 <div>
                   <p className="font-display text-base font-semibold text-white">
-                    Trusted across critical infrastructure engagements
+                    Experience across enterprise security environments
                   </p>
                   <p className="mt-1 text-sm text-gray-500">
-                    Delivering security assurance aligned with Saudi Aramco CCC, NCA ECC, SAMA CSF, CST CRF, and ISO/IEC 27001.
+                    Experience spanning Saudi regulatory frameworks, security assessments, SIEM engineering and compliance evidence reviews.
                   </p>
                 </div>
               </div>
               <div className="flex items-center gap-6 text-gray-500">
                 <div className="flex items-center gap-2 text-sm">
-                  <Globe2 className="h-4 w-4 text-accent-light" /> KSA &amp; India
+                  <Globe2 className="h-4 w-4 text-accent-light" /> Riyadh · GCC
                 </div>
                 <div className="flex items-center gap-2 text-sm">
-                  <Award className="h-4 w-4 text-accent-light" /> ISC2 · CCNA · Fortinet
+                  <Award className="h-4 w-4 text-accent-light" /> ISC2 CC · CCNA
                 </div>
               </div>
             </div>
@@ -53,8 +73,8 @@ export default function HomePage() {
         <div className="container-section">
           <SectionHeading
             eyebrow="What I Do"
-            title="Enterprise Security Services, End to End"
-            description="From adversary-perspective testing to full-lifecycle SIEM engineering and regulatory compliance — a single point of accountability across the security lifecycle."
+            title="Technical Security & Consulting"
+            description="A practical mix of offensive security, security operations and governance — supporting both organizational security requirements and hands-on technical delivery."
           />
           <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.slice(0, 4).map((s, i) => (
@@ -75,8 +95,8 @@ export default function HomePage() {
         <div className="container-section">
           <SectionHeading
             eyebrow="Specializations"
-            title="Offense and Defense, Under One Roof"
-            description="A rare blend of offensive security depth and blue-team engineering capability, reinforced by hands-on governance and compliance experience."
+            title="Offensive, Defensive & Governance"
+            description="Bringing together penetration testing, SIEM engineering and compliance experience to understand security from multiple operational perspectives."
           />
           <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {skillCategories.slice(0, 4).map((cat, i) => (
@@ -107,8 +127,8 @@ export default function HomePage() {
         <div className="container-section">
           <SectionHeading
             eyebrow="Selected Work"
-            title="Featured Projects"
-            description="Real enterprise deployments spanning SIEM engineering, privileged access management, and offensive security testing."
+            title="Selected Projects & Engagements"
+            description="A selection of security assessments, compliance evidence reviews, SIEM engineering work and independent consulting deliverables."
           />
           <div className="mt-16 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
             {featured.map((p, i) => (

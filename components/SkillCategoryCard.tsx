@@ -18,25 +18,10 @@ export default function SkillCategoryCard({
           </div>
           <h3 className="font-display text-base font-semibold text-white">{category.title}</h3>
         </div>
-
-        <div className="mt-5">
-          <div className="mb-1.5 flex items-center justify-between text-[11px]">
-            <span className="text-gray-500">{category.proficiencyLabel}</span>
-            <span className="font-medium text-gray-400">{category.proficiency}%</span>
-          </div>
-          <div className="progress-track">
-            <div
-              className="progress-fill transition-all duration-700"
-              style={{ width: `${category.proficiency}%` }}
-            />
-          </div>
-        </div>
-
-        <div className="mt-5 flex flex-wrap gap-2 border-t border-white/[0.08] pt-5">
-          {category.skills.map((s) => (
-            <span key={s} className="badge">
-              {s}
-            </span>
+        <p className="mt-4 text-xs leading-relaxed text-gray-500">Tools, technologies and hands-on focus areas</p>
+        <div className="mt-4 flex flex-wrap gap-2 border-t border-white/[0.08] pt-5">
+          {category.skills.map((skill) => (
+            <span key={skill} className="badge">{skill}</span>
           ))}
         </div>
       </div>

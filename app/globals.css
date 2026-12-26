@@ -14,7 +14,7 @@
 
 html,
 body {
-  background-color: #07111f;
+  background-color: #060d18;
   color: #e5e7eb;
 }
 
@@ -96,6 +96,7 @@ body {
   background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
   background-size: 44px 44px;
+  mask-image: linear-gradient(to bottom, black, transparent 88%);
 }
 
 .dot-grid {
@@ -114,4 +115,24 @@ body {
 
 .progress-fill {
   @apply h-full rounded-full bg-accent-gradient;
+}
+
+/* Portfolio 2.0 premium finish */
+:root {
+  color-scheme: dark;
+}
+html {
+  scroll-padding-top: 6rem;
+}
+body {
+  background-image: radial-gradient(ellipse at 14% 0%, rgba(37, 99, 235, 0.10), transparent 34rem),
+    radial-gradient(ellipse at 90% 18%, rgba(14, 165, 233, 0.06), transparent 30rem);
+}
+.glass-card {
+  border-color: rgba(148, 163, 184, 0.12);
+  background: linear-gradient(145deg, rgba(16, 31, 51, 0.88), rgba(8, 17, 30, 0.94));
+}
+.glass-panel {
+  border-color: rgba(148, 163, 184, 0.15);
+  background: rgba(13, 25, 42, 0.72);
 }

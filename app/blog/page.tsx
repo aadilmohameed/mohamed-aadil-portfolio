@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 import { blogPosts } from "@/lib/data";
-import { Clock, ArrowUpRight } from "lucide-react";
+import { Clock, ArrowUpRight, Flag, ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -20,7 +21,19 @@ export default function BlogPage() {
             title="Technical Writing & Field Notes"
             description="Practical write-ups on SIEM engineering, detection content, penetration testing methodology, and cybersecurity compliance frameworks in Saudi Arabia. New articles publishing soon."
           />
-          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <Reveal>
+            <Link href="/campaign" className="glass-card group mt-12 block p-6 sm:p-8">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="badge border-accent/30 bg-accent/10 text-accent-light"><Flag className="h-3 w-3" /> Featured campaign</span>
+                <span className="text-xs text-gray-500">Launched 26 December 2026</span>
+              </div>
+              <h2 className="mt-5 font-display text-2xl font-bold text-white sm:text-3xl">GETTING HIRED BEFORE RAMADAN 🇸🇦</h2>
+              <p className="mt-2 text-sm font-medium text-accent-light">44 Days. One Mission. One Opportunity.</p>
+              <p className="mt-4 max-w-3xl text-sm leading-relaxed text-gray-400">A personal, public-facing career initiative documenting a proactive search for a cybersecurity opportunity in Saudi Arabia through company visits, networking and targeted applications.</p>
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white">Explore the campaign <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+            </Link>
+          </Reveal>
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {blogPosts.map((post, i) => (
               <Reveal key={post.slug} delay={(i % 3) * 0.08}>
                 <div className="glass-card group flex h-full flex-col p-6">

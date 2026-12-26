@@ -11,6 +11,7 @@ export default function CertificationCard({
   index: number;
 }) {
   const inProgress = cert.status === "In Progress";
+  const fundamentals = cert.status === "Fundamentals";
   return (
     <Reveal delay={(index % 4) * 0.08}>
       <div className="glass-card flex h-full flex-col p-6">
@@ -22,7 +23,9 @@ export default function CertificationCard({
             className={`badge ${
               inProgress
                 ? "border-amber-500/30 bg-amber-500/10 text-amber-400"
-                : "border-success/30 bg-success/10 text-success"
+                : fundamentals
+                  ? "border-white/15 bg-white/5 text-gray-300"
+                  : "border-success/30 bg-success/10 text-success"
             }`}
           >
             {inProgress ? <Clock className="h-3 w-3" /> : <CheckCircle2 className="h-3 w-3" />}

@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
 import { site } from "@/lib/site";
 import { services } from "@/lib/data";
-import { Mail, Linkedin, Github, MapPin, Clock, CircleDot, MessageSquare, CalendarCheck, FileCheck2 } from "lucide-react";
+import { Mail, Linkedin, Github, MapPin, Clock, CircleDot, MessageSquare, CalendarCheck, FileCheck2, MessageCircle } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -16,7 +16,10 @@ const details = [
   { icon: Mail, label: "Email", value: site.email, href: `mailto:${site.email}` },
   { icon: Linkedin, label: "LinkedIn", value: "mohamed-aadil-206411267", href: site.linkedin },
   { icon: Github, label: "GitHub", value: "github.com/mohamedaadil", href: site.github },
-  { icon: MapPin, label: "Location", value: site.location, href: undefined }
+  { icon: MapPin, label: "Location", value: site.location, href: undefined },
+  ...(site.whatsappNumber
+    ? [{ icon: MessageCircle, label: "WhatsApp", value: "Message me on WhatsApp", href: `https://wa.me/${site.whatsappNumber.replace(/\D/g, "")}` }]
+    : [])
 ];
 
 const process = [
@@ -54,7 +57,7 @@ export default function ContactPage({
           <SectionHeading
             eyebrow="Contact"
             title="Let's Discuss Your Security Requirement"
-            description="Whether it's a penetration test, a production SIEM deployment, or a compliance assessment against a Saudi regulatory framework — tell me about the environment and I'll respond with next steps."
+            description="For recruiters, hiring teams and organizations seeking cybersecurity consulting support across penetration testing, SOC and SIEM, or regulatory compliance — share a little about your requirement and I will respond with next steps."
           />
 
           <div className="mt-16 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">

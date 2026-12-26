@@ -142,31 +142,18 @@ export default function ContactForm({ defaultSubject = "" }: { defaultSubject?: 
       submitted_date: submittedDate
     };
 
-    // TEMPORARY DEBUGGING — remove once auto-reply delivery is confirmed working.
-    console.log("Service ID:", EMAILJS_SERVICE_ID);
-    console.log("Notification Template:", EMAILJS_TEMPLATE_ID);
-    console.log("Auto Reply Template:", EMAILJS_AUTOREPLY_TEMPLATE_ID);
-    console.log("Public Key:", EMAILJS_PUBLIC_KEY);
-
     try {
       // 1. Send the enquiry notification to Mohamed Aadil.
       await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams, {
         publicKey: EMAILJS_PUBLIC_KEY
       });
-      // TEMPORARY DEBUGGING — remove once auto-reply delivery is confirmed working.
-      console.log("Notification email sent successfully");
-
       // 2. Best-effort auto-reply to the visitor. This should never block or fail
       // the overall submission — the enquiry has already been delivered above.
       if (EMAILJS_AUTOREPLY_TEMPLATE_ID) {
         try {
-          // TEMPORARY DEBUGGING — remove once auto-reply delivery is confirmed working.
-          console.log("Sending auto reply...");
           await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_AUTOREPLY_TEMPLATE_ID, templateParams, {
             publicKey: EMAILJS_PUBLIC_KEY
           });
-          // TEMPORARY DEBUGGING — remove once auto-reply delivery is confirmed working.
-          console.log("Auto reply sent successfully");
         } catch (autoReplyError) {
           console.error("Auto reply failed:", autoReplyError);
         }

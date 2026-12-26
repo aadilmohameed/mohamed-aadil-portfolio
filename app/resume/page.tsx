@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
-import { resumes } from "@/lib/data";
-import { Download, FileText } from "lucide-react";
+import { Download, FileText, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Download Mohamed Aadil's Cyber Security Consultant, Penetration Tester, and SIEM Engineer resumes — each tailored for a specific cybersecurity specialization."
+    "Download Mohamed Aadil's consolidated Cyber Security Specialist resume covering GRC, VAPT, SIEM, PAM, endpoint security and cybersecurity consulting."
 };
 
 export default function ResumePage() {
@@ -16,27 +15,41 @@ export default function ResumePage() {
       <section className="section-padding">
         <div className="container-section">
           <SectionHeading
-            eyebrow="Resume"
-            title="Download a Role-Specific Resume"
-            description="Three tailored resumes drawing from the same professional history — choose the one that matches the conversation you want to have."
+            eyebrow="Professional Resume"
+            title="One Consolidated Cybersecurity Profile"
+            description="A unified overview of my experience across GRC, VAPT, SIEM, PAM, endpoint security, incident response and cybersecurity consulting."
           />
-          <div className="mt-16 grid gap-6 md:grid-cols-3">
-            {resumes.map((r, i) => (
-              <Reveal key={r.file} delay={i * 0.1}>
-                <div className="glass-card flex h-full flex-col p-7">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent-light">
-                    <FileText className="h-6 w-6" />
-                  </div>
-                  <h3 className="mt-5 font-display text-base font-semibold text-white">{r.label}</h3>
-                  <p className="mt-2.5 flex-1 text-sm leading-relaxed text-gray-400">{r.description}</p>
-                  <a href={r.file} download className="btn-primary mt-6 w-full">
-                    <Download className="h-4 w-4" />
-                    Download PDF
-                  </a>
+          <Reveal className="mx-auto mt-14 max-w-3xl">
+            <div className="glass-card p-8 sm:p-10">
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-accent/10 text-accent-light">
+                  <FileText className="h-7 w-7" />
                 </div>
-              </Reveal>
-            ))}
-          </div>
+                <div className="min-w-0 flex-1">
+                  <h3 className="font-display text-xl font-semibold text-white">Mohamed Aadil</h3>
+                  <p className="mt-1 text-sm text-accent-light">Cyber Security Specialist | GRC · VAPT · SIEM · PAM</p>
+                  <p className="mt-2 text-sm leading-relaxed text-gray-400">
+                    Riyadh, Saudi Arabia · Transferable Iqama · 2+ years of experience
+                  </p>
+                </div>
+                <ShieldCheck className="hidden h-7 w-7 text-accent-light sm:block" />
+              </div>
+              <div className="mt-7 grid gap-3 border-t border-white/10 pt-6 text-sm text-gray-400 sm:grid-cols-2">
+                <p>GRC & Saudi regulatory frameworks</p>
+                <p>Penetration testing & vulnerability assessment</p>
+                <p>Wazuh SIEM & security monitoring</p>
+                <p>Wallix Bastion PAM & endpoint security</p>
+              </div>
+              <a
+                href="/resumes/Mohamed_Aadil_Cyber_Security_Specialist.pdf"
+                download
+                className="btn-primary mt-8 w-full sm:w-auto"
+              >
+                <Download className="h-4 w-4" />
+                Download Consolidated Resume
+              </a>
+            </div>
+          </Reveal>
         </div>
       </section>
     </div>

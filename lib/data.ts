@@ -7,19 +7,19 @@ export const navLinks: NavLink[] = [
   { label: "Projects", href: "/projects" },
   { label: "Skills", href: "/skills" },
   { label: "Experience", href: "/experience" },
+  { label: "Consulting", href: "/consulting" },
   { label: "Certifications", href: "/certifications" },
   { label: "Blog", href: "/blog" },
+  { label: "Campaign", href: "/campaign" },
   { label: "Resume", href: "/resume" },
   { label: "Contact", href: "/contact" }
 ];
 
 export const stats = [
-  { label: "Years Experience", value: 2, suffix: "+" },
-  { label: "Security Assessments Delivered", value: 15, suffix: "+" },
-  { label: "Enterprise Deployments", value: 8, suffix: "+" },
-  { label: "Compliance Frameworks", value: 5, suffix: "" },
-  { label: "Security Technologies", value: 20, suffix: "+" },
-  { label: "Projects Completed", value: 6, suffix: "+" }
+  { label: "Years of Cybersecurity Experience", value: 2, suffix: "+" },
+  { label: "CST Controls Reviewed", value: 25, suffix: "" },
+  { label: "Named VAPT / IT-OT Engagements", value: 3, suffix: "" },
+  { label: "Core Practice Areas", value: 4, suffix: "" }
 ];
 
 export type Service = {
@@ -58,7 +58,7 @@ export const services: Service[] = [
       "Custom detection & alerting rule development",
       "SOC and executive dashboard design"
     ],
-    technologies: ["Wazuh", "Fortinet", "Sophos", "Cisco Syslog", "Microsoft 365"]
+    technologies: ["Wazuh", "Suricata", "Fortinet", "Sophos", "Cisco Syslog", "Microsoft 365"]
   },
   {
     slug: "soc-consulting",
@@ -179,6 +179,7 @@ export const skillCategories: SkillCategory[] = [
     proficiencyLabel: "Production SIEM engineering",
     skills: [
       "Wazuh SIEM",
+      "Suricata",
       "Splunk",
       "ELK Stack",
       "Sumo Logic",
@@ -260,7 +261,8 @@ export const skillCategories: SkillCategory[] = [
       "OpenVAS",
       "OWASP ZAP",
       "Wireshark",
-      "Kali Linux"
+      "Kali Linux",
+      "Wireshark"
     ]
   },
   {
@@ -276,6 +278,12 @@ export const skillCategories: SkillCategory[] = [
       "VirtualBox",
       "Fortinet",
       "Sophos",
+      "Kaspersky EDR",
+      "Trend Micro",
+      "CrowdStrike",
+      "Qualys",
+      "Microsoft Intune",
+      "Netskope",
       "Cisco (Syslog Forwarding)",
       "Microsoft 365"
     ]
@@ -321,32 +329,35 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Penetration Tester",
-    company: "Smart Shield Cyber Security Company",
-    location: "Riyadh, KSA",
-    period: "Apr 2025 – Present",
+    role: "Independent Cybersecurity Consultant",
+    company: "Independent Consulting",
+    location: "Riyadh, Saudi Arabia",
+    period: "Sep 2026 – Present",
     bullets: [
-      "Execute web application, network, and infrastructure penetration testing engagements to identify, validate, and exploit vulnerabilities across client and internal environments, aligned with OWASP Top 10 and Aramco security standards.",
-      "Conduct comprehensive vulnerability assessments using Nmap, Burp Suite, Tenable Nessus, and Wireshark; perform exploitation and post-exploitation analysis to evaluate real-world business risk.",
-      "Apply CVSS scoring methodology to prioritize identified risks and develop actionable remediation strategies aligned with client compliance requirements and security control frameworks.",
-      "Perform GRC and compliance assessments — policy reviews, risk assessments, security control testing, and gap analysis against ISO/IEC 27001, SAMA CSF, Saudi Aramco CCC, NCA ECC, and CST CRF.",
-      "Led an internal cybersecurity compliance audit for an enterprise client against the Saudi Aramco CCC framework, identifying control gaps and recommending corrective actions.",
-      "Deployed and hardened Wallix Bastion PAM and Wazuh SIEM in production environments to centralize privileged access control and enterprise-wide log monitoring and threat detection.",
-      "Deliver detailed technical and executive-level security reports including proof-of-concept evidence, CVSS risk ratings, compliance gap summaries, and prioritized mitigation recommendations."
-    ],
-    subsections: [
-      {
-        title: "Technical Presales & Solution Consulting",
-        bullets: [
-          "Participated in customer technical discovery meetings to understand business objectives, infrastructure environment, and cybersecurity requirements.",
-          "Recommended suitable cybersecurity solutions — including SIEM, Vulnerability Management, PAM, Email Security, and Endpoint Security — aligned to customer security posture and compliance obligations.",
-          "Coordinated with OEMs and cybersecurity vendors for product demonstrations, licensing discussions, and Proof of Concept (POC) activities.",
-          "Assisted in preparing technical proposals, Statements of Work (SOW), Bills of Materials (BOM), and RFP/RFQ responses in collaboration with the sales team.",
-          "Presented cybersecurity solution architectures and implementation approaches to customer stakeholders.",
-          "Worked alongside sales and implementation teams to translate customer requirements into actionable technical cybersecurity solutions.",
-          "Supported customers during solution evaluations and technology selection throughout the presales lifecycle."
-        ]
-      }
+      "Deliver independent cybersecurity consulting services across GRC, security engineering, vulnerability management, and cybersecurity solution implementation for organizations in Saudi Arabia.",
+      "Conduct CST CRF compliance assessments, including control-level evidence verification, implementation status reviews, gap identification, and audit-readiness documentation.",
+      "Perform cybersecurity risk assessments, security control validation, compliance gap analysis, and remediation planning aligned with NCA ECC, SAMA CSF, CST CRF, Saudi Aramco CCC, and ISO/IEC 27001.",
+      "Develop and review technical documentation, cybersecurity assessment reports, evidence trackers, Statements of Work (SOW), technical proposals, and corrective action plans.",
+      "Design and prepare SOC/SIEM deployment solutions using Wazuh and Suricata, covering security monitoring architecture, log integration requirements, detection capabilities, and implementation planning.",
+      "Provide technical consulting across SIEM, PAM, EDR, email security, Microsoft 365 security integration, and enterprise security solutions.",
+      "Engage with client stakeholders to understand security requirements, recommend appropriate cybersecurity solutions, coordinate technical discussions, and support security improvement initiatives."
+    ]
+  },
+  {
+    role: "Cybersecurity Engineer",
+    company: "Smart Shield Cyber Security Company",
+    location: "Riyadh, Saudi Arabia",
+    period: "Feb 2025 – Sep 2026",
+    bullets: [
+      "Conducted end-to-end GRC and regulatory compliance assessments against NCA ECC, SAMA CSF, CST CRF, Saudi Aramco CCC, and ISO/IEC 27001, including control reviews, gap assessments, risk assessments, and compliance documentation.",
+      "Delivered CST CRF assessment support, reviewing applicable controls, evaluating implementation status, identifying compliance gaps, and providing technical remediation recommendations and governance documentation.",
+      "Conducted a Saudi Aramco CCC general requirements audit, assessing 23 controls, collecting and validating technical evidence, documenting findings, and preparing assessment evidence for submission to the designated assessment company.",
+      "Supported remediation of Saudi Aramco CCC TPC 18 and TPC 19 gaps through VAPT and SIEM implementation activities, alongside website/domain unblocking support.",
+      "Supported NCA ECC compliance assessment activities by reviewing previous audit reports, validating domain-wise control evidence, assessing implementation gaps, conducting risk assessments, and supporting control implementation and governance documentation.",
+      "Applied CVSS scoring and risk-based prioritization to identify security weaknesses and recommend remediation actions aligned with client requirements and applicable security controls.",
+      "Deployed and operationalized Wazuh SIEM across virtualized environments, integrating firewalls, network devices, Sysmon, Microsoft 365, and VirusTotal for centralized log monitoring and threat detection.",
+      "Deployed and hardened Wallix Bastion PAM, onboarding Windows and Linux servers and enabling privileged access governance, session recording, and audit logging.",
+      "Executed web application, network, and infrastructure VAPT engagements, validating vulnerabilities and delivering technical reports with proof-of-concept evidence and prioritized remediation recommendations."
     ]
   },
   {
@@ -356,8 +367,8 @@ export const experience: ExperienceItem[] = [
     period: "May 2024 – Jan 2025",
     bullets: [
       "Performed security monitoring, log correlation, and network traffic analysis using SIEM platforms, enabling early threat detection and reducing mean time to identify (MTTI) security incidents.",
-      "Executed incident response and breach analysis activities including log review, root-cause analysis, and formal incident reporting to management.",
-      "Configured firewall rules, managed endpoint protection, and coordinated patch management; conducted vulnerability assessments within defined SLA timelines.",
+      "Executed incident response and breach analysis activities including log review, root-cause analysis, and formal incident reporting to management, ensuring timely escalation and complete documentation.",
+      "Configured firewall rules, managed endpoint protection, and coordinated patch management; conducted vulnerability assessments and collaborated cross-functionally to remediate risks within defined SLA timelines.",
       "Operated Kali Linux in authorized lab and internal environments to ethically exploit known vulnerabilities, validating security gaps and supporting evidence-based remediation.",
       "Maintained incident records, risk registers, and remediation documentation to support audit readiness and ongoing compliance activities."
     ]
@@ -367,7 +378,7 @@ export const experience: ExperienceItem[] = [
 export type Certification = {
   name: string;
   issuer: string;
-  status: "Certified" | "In Progress";
+  status: "Certified" | "In Progress" | "Fundamentals";
   icon: string;
   focusArea: string;
 };
@@ -388,11 +399,11 @@ export const certifications: Certification[] = [
     focusArea: "Practical, hands-on penetration testing methodology"
   },
   {
-    name: "Cisco Certified Network Associate (CCNA)",
-    issuer: "Cisco",
-    status: "Certified",
+    name: "CCNA Networking Fundamentals",
+    issuer: "Professional Development",
+    status: "Fundamentals",
     icon: "Network",
-    focusArea: "Enterprise networking, routing & switching fundamentals"
+    focusArea: "Networking fundamentals and routing & switching concepts"
   },
   {
     name: "Ethical Hacking & Penetration Testing",
@@ -473,6 +484,85 @@ export type ProjectCaseStudy = {
 };
 
 export const projects: ProjectCaseStudy[] = [
+  {
+    slug: "cst-crf-compliance-evidence-review",
+    title: "CST CRF Compliance Evidence Review",
+    category: "GRC & Compliance",
+    summary: "Independent consulting engagement reviewing evidence and audit readiness across 25 CST CRF controls for a Saudi organization.",
+    cover: "compliance",
+    complexity: "Saudi Regulatory Compliance",
+    businessImpact: "Organized control evidence, highlighted documentation gaps, and supported audit preparation with a structured tracker and readiness findings.",
+    technologies: ["CST CRF", "Evidence Tracker", "Gap Assessment", "Google Workspace", "Policy & Procedure Review"],
+    overview: "Provided independent consulting support for a CST CRF compliance evidence review. The engagement focused on checking supporting evidence for 25 controls, reviewing implementation status and N/A justifications, and preparing clear findings for audit follow-up.",
+    objectives: [
+      "Review supporting evidence for 25 CST CRF controls",
+      "Validate evidence relevance, completeness, and currency",
+      "Review the rationale for controls marked not applicable",
+      "Record gaps and provide practical corrective recommendations"
+    ],
+    architecture: "The review used a control-by-control evidence tracker linking each requirement to its implementation status, supporting documents, observations, and recommended follow-up actions.",
+    challenges: [
+      "Ensuring evidence clearly demonstrated the control requirement",
+      "Distinguishing implemented controls from controls requiring additional proof",
+      "Making N/A justifications understandable and supportable during audit discussions"
+    ],
+    implementation: [
+      "Reviewed evidence and documentation against 25 CST CRF controls",
+      "Checked implementation evidence and recorded observations in an evidence tracker",
+      "Reviewed the stated N/A rationale for applicable controls",
+      "Identified missing, outdated, or insufficient supporting evidence",
+      "Prepared recommendations and audit-readiness findings for client follow-up"
+    ],
+    results: [
+      "Completed a structured review covering 25 controls",
+      "Delivered an evidence tracker and gap observations",
+      "Provided corrective recommendations and audit-readiness support"
+    ],
+    lessons: [
+      "Evidence should directly demonstrate the control activity rather than simply reference a policy",
+      "Clear ownership, dates, versions, and approval records improve audit traceability"
+    ],
+    featured: true
+  },
+  {
+    slug: "open-source-soc-deployment-consulting",
+    title: "Open-Source SOC Deployment Consulting",
+    category: "SOC & SIEM Consulting",
+    summary: "Prepared a technical proposal and deployment scope for an open-source SOC environment built around Wazuh and Suricata.",
+    cover: "wazuh",
+    complexity: "Independent Consulting · Solution Planning",
+    businessImpact: "Defined a practical starting architecture and implementation scope for centralized security monitoring and network threat detection.",
+    technologies: ["Wazuh SIEM", "Suricata", "Ubuntu Server", "Log Collection", "Network IDS", "SOC Architecture"],
+    overview: "An independent consulting engagement focused on planning an open-source SOC deployment. The work centered on preparing a technical proposal, defining the solution scope, and describing how Wazuh and Suricata can contribute to centralized monitoring and network threat detection. This portfolio entry represents proposal and planning work, not a claim that the production deployment has been completed.",
+    objectives: [
+      "Define the scope for an open-source SOC environment",
+      "Describe the roles of Wazuh SIEM and Suricata",
+      "Outline deployment components and implementation considerations",
+      "Prepare a clear technical proposal for stakeholder review"
+    ],
+    architecture: "The proposed solution combines Wazuh for security event collection, analysis, and alerting with Suricata for network intrusion detection. Detailed sizing and integration decisions are to be confirmed against the client's final environment.",
+    challenges: [
+      "Keeping the proposed architecture aligned with the client's actual environment and budget",
+      "Separating confirmed requirements from assumptions that need validation during discovery",
+      "Explaining open-source components and implementation responsibilities clearly"
+    ],
+    implementation: [
+      "Reviewed the requested SOC deployment scope",
+      "Structured a Wazuh and Suricata solution approach",
+      "Prepared the technical proposal and implementation scope",
+      "Outlined deployment considerations and project delivery phases"
+    ],
+    results: [
+      "Prepared an updated technical proposal for stakeholder consideration",
+      "Documented the proposed Wazuh and Suricata solution approach",
+      "Established a foundation for detailed discovery and implementation planning"
+    ],
+    lessons: [
+      "SOC architecture should be sized against log sources, retention, endpoint count, and operational responsibilities",
+      "A proposal should clearly distinguish planned capabilities from deployed and tested outcomes"
+    ],
+    featured: true
+  },
   {
     slug: "enterprise-wazuh-siem-deployment",
     title: "Enterprise Wazuh SIEM Deployment",
@@ -805,20 +895,3 @@ export const projects: ProjectCaseStudy[] = [
   }
 ];
 
-export const resumes = [
-  {
-    label: "Cyber Security Consultant Resume",
-    description: "Flagship consulting resume combining VAPT, SIEM, GRC, and PAM experience.",
-    file: "/resumes/Mohamed_Aadil_Resume_CyberSecurityConsultant.pdf"
-  },
-  {
-    label: "Penetration Tester Resume",
-    description: "Focused on VAPT, offensive security tooling, and exploitation methodology.",
-    file: "/resumes/Mohamed_Aadil_Resume_PenetrationTester.pdf"
-  },
-  {
-    label: "SIEM Engineer Resume",
-    description: "Positioned around Wazuh SIEM engineering, detection, and blue team capability.",
-    file: "/resumes/Mohamed_Aadil_Resume_SIEMEngineer.pdf"
-  }
-];
